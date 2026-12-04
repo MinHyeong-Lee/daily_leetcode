@@ -48,7 +48,9 @@
    </a>
   </td>
   <td class="fri">
-   4
+   <a href="20261204.py">
+    4
+   </a>
   </td>
   <td class="sat">
    5
